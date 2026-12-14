@@ -18,7 +18,7 @@ Copy to paste into Google Business Profile (business.google.com), plus messages 
 | **Phone** | 340-725-1919 |
 | **Website** | https://reliablesolutionsvi.com/ |
 | **Appointment link** | https://reliablesolutionsvi.com/#booking |
-| **Hours** | Mon–Sat 8:00 AM – 6:00 PM, Sunday closed |
+| **Hours** | Mon–Fri 8:00 AM – 6:00 PM, Sat 9:00 AM – 6:00 PM, Sunday closed |
 | **Attributes** | Locally owned. Add "Online appointments" and "Onsite services" if offered. |
 
 The name, phone number and website must match the website exactly, including the phone format. List them the same way everywhere else too (Yelp, Bing Places, Apple Business Connect, Facebook, the Chamber of Commerce).
