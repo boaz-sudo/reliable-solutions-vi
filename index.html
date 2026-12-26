@@ -509,6 +509,20 @@
     .rating input:focus-visible + label { outline: 2px solid var(--rust); outline-offset: 3px; border-radius: 4px; }
     .guestbook .btn { width: 100%; margin-top: 4px; }
 
+    /* Google reviews on site */
+    .g-reviews { margin-top: 32px; display: grid; gap: 16px; max-width: 46ch; }
+    .g-reviews-head { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--text-faint); }
+    .g-reviews-head .g-score { color: var(--ink); font-weight: 700; letter-spacing: .08em; }
+    .g-stars { display: inline-flex; gap: 2px; color: #F5A623; line-height: 0; }
+    .g-stars svg { width: 15px; height: 15px; }
+    .g-review { background: var(--paper-flat); border: 1px solid var(--hairline); border-radius: var(--r-lg); padding: 20px 22px; box-shadow: var(--paper-shadow); }
+    .g-review blockquote { margin: 10px 0 0; font-size: 15px; line-height: 1.55; color: var(--text); }
+    .g-review figcaption { margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 13px; color: var(--text-muted); }
+    .g-review figcaption b { color: var(--ink); font-weight: 600; }
+    .g-reviews-link { font-size: 14px; font-weight: 600; color: var(--rust); text-decoration: underline; text-underline-offset: 3px; justify-self: start; }
+    .g-reviews-link:hover { color: var(--rust-deep); }
+    #google-reviews-widget:empty { display: none; }
+
     /* Booking — two-tone panel */
     .panel { border: 2px solid var(--ink); border-radius: var(--r-xxl); overflow: hidden; display: grid; grid-template-columns: 5fr 7fr; }
     .panel-info { background: var(--rust); color: var(--cream); padding: 48px 40px; position: relative; overflow: hidden; }
@@ -858,6 +872,19 @@
           <h2>Worked with us? <em>Leave a review.</em></h2>
           <p class="lead">Your experience helps your island neighbors choose with confidence — and helps us keep getting better.</p>
           <a class="btn btn-secondary" href="https://g.page/r/CbeeRUGdfFtOEBM/review" target="_blank" rel="noopener" style="margin-top:20px;">Review us on Google</a>
+
+          <!-- Google reviews -->
+          <div class="g-reviews" aria-label="Reviews from Google">
+            <div class="g-reviews-head"><span class="g-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg></span><span><span class="g-score">5.0</span> on Google</span></div>
+            <!-- GOOGLE REVIEWS WIDGET: paste the review widget embed code (e.g. Trustindex) inside this div. While it is empty it stays hidden. Once the widget works, the hand-added review card below can be removed. -->
+            <div id="google-reviews-widget"></div>
+            <figure class="g-review">
+              <span class="g-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg></span>
+              <blockquote>“Excellent experience with our CCTV installation. Professional, knowledgeable, and efficient service from beginning to end. The installation was neat, the system works perfectly, and Michael made sure I understood how to use the cameras and monitor the system. Truly impressed with the quality of work and attention to detail. Highly recommended for anyone needing a dependable CCTV security system!”</blockquote>
+              <figcaption><span><b>Aileen Santos</b> · Caribe Cargo</span><span>Google · Dec 2026</span></figcaption>
+            </figure>
+            <a class="g-reviews-link" href="https://g.page/r/CbeeRUGdfFtOEBM/review" target="_blank" rel="noopener">See all reviews on Google</a>
+          </div>
         </div>
         <div class="guestbook reveal">
           <div class="index-card">
