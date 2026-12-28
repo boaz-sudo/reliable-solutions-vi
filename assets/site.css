@@ -173,3 +173,7 @@ footer { border-top: 1px solid var(--hairline); padding: 64px 0 32px; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* In-text links */
+.lead a, .prose a, .card p a, details p a { text-decoration: underline; text-decoration-color: var(--rust); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.lead a:hover, .prose a:hover, .card p a:hover, details p a:hover { color: var(--rust); }
