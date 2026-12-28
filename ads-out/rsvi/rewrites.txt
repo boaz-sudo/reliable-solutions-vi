@@ -1,0 +1,122 @@
+REWRITES FOR RELIABLE SOLUTIONS VI. Drafts for review. Nothing has been published.
+
+==================================================================
+AD SET A: VACATION RENTAL OWNERS
+Landing page: https://reliablesolutionsvi.com/vacation-rentals/
+==================================================================
+
+--- A-i | Pattern: scenario story opener ---
+Primary text:
+It's Saturday night and you're on the mainland. New guests check in to your villa tomorrow. Did the gate get closed after the cleaners left? Is the Wi-Fi still up?
+
+You shouldn't have to wait for a guest message to find out.
+
+We set up exterior cameras you can watch live from your phone, and guest Wi-Fi that reaches the pool, kept separate from your cameras and owner devices. Coverage is exterior-only, so entrances and outdoor areas are protected without recording private spaces.
+
+Locally owned on St. Thomas. Book a free, no-pressure site assessment. We can meet you or your property manager on-site.
+Headline: Check on your villa from the mainland
+Call to action: Learn More
+
+--- A-ii | Pattern: pain question, then a checklist ---
+Primary text:
+Is weak Wi-Fi on the deck showing up in your reviews?
+
+Guests work, stream and video-call from all over the property. One router in a closet can't keep up.
+- Wired access points so Wi-Fi reaches the pool and the far bedroom
+- Guest network kept separate from your cameras and owner devices
+- Exterior cameras you can view from your phone
+- Optional care plans with system monitoring and post-storm checks on request
+
+Clean, labeled, weather-sealed work by a local St. Thomas team. Book a free site assessment.
+Headline: Guest Wi-Fi that reaches the pool
+Call to action: Book Now
+
+--- A-iii | Pattern: plain "how it works" explainer ---
+Primary text:
+How to add cameras to your rental without upsetting guests.
+
+Booking platforms generally allow disclosed exterior cameras and ban cameras in private spaces. So we design exterior-only coverage: entrances, driveways, parking and gates. You watch live or play back from your phone, anywhere you have internet. Always check your platform's current policy and disclose cameras in your listing.
+
+Free walkthrough with you or your property manager, then a plain-language written quote with no hidden fees.
+Headline: Rental cameras, done the right way
+Call to action: Learn More
+
+==================================================================
+AD SET B: SECURITY CAMERAS FOR HOMES AND BUSINESSES
+Landing page: https://reliablesolutionsvi.com/security-cameras/
+==================================================================
+
+--- B-i | Pattern: scenario story opener, set against the DIY gadget ads ---
+Primary text:
+The cheap camera on the porch was easy to put up. Then the salt air got to it.
+
+Heat, salt and power flickers are hard on electronics here. That's why we install weather and salt-air rated cameras with local and cloud recording, so the footage is there when you need it.
+
+4K and night vision. Watch live or play it back on your phone. Installed cleanly by a local team that walks you through it before we leave.
+
+Book a free, no-pressure site assessment on St. Thomas or St. John.
+Headline: Cameras built for island air
+Call to action: Get Quote
+
+--- B-ii | Pattern: pain question, then a checklist ---
+Primary text:
+Do you know what happens at your shop after closing?
+
+- 4K HD and night-vision cameras
+- Weather and salt-air rated hardware
+- Live and recorded view from your phone
+- Local and cloud recording
+- A clear quote with every line explained and no hidden fees
+
+We plan coverage around what matters at your place, install it cleanly and stay a phone call away. Locally owned, licensed and insured.
+Headline: See your property from anywhere
+Call to action: Get Quote
+
+--- B-iii | Pattern: plain "how it works" explainer ---
+Primary text:
+Here's what a free site assessment with us looks like.
+
+First, we walk your property with you and note what needs coverage, where cable can run and where power is.
+Then you get a written plan: equipment, placement, timeline and price, every line explained.
+Last, we install, test everything and set up the app on your phone before we leave.
+
+No cost, no pressure, just honest advice. We reply within one business day.
+Headline: Free, no-pressure site assessment
+Call to action: Book Now
+Landing page for this one: https://reliablesolutionsvi.com/#booking
+
+==================================================================
+AD SET C: NETWORK AND WI-FI INSTALLATION
+Landing page: https://reliablesolutionsvi.com/network-installation/
+==================================================================
+
+--- C-i | Pattern: scenario story opener ---
+Primary text:
+Your video call freezes every time you walk to the back of the house. You've restarted the router, bought an extender and moved it twice.
+
+The fix usually isn't another gadget. It's wired access points placed where you actually use the internet, with Cat6 or fiber run cleanly and labeled.
+
+We design and install whole-property Wi-Fi for homes, villas and businesses on St. Thomas. Free site assessment, clear quote, no hidden fees.
+Headline: Wi-Fi that reaches every corner
+Call to action: Learn More
+
+--- C-ii | Pattern: pain question, then a checklist ---
+Primary text:
+Is your office still running on the router the internet company left behind?
+
+- Cat6 and fiber structured cabling
+- Switches, routers and access points set up properly
+- Clean, labeled and ready to expand
+- Optional care plans with monitoring, patches and firmware updates
+
+One local team for the install and the support after. Licensed and insured.
+Headline: An office network, done properly
+Call to action: Get Quote
+
+--- C-iii | Pattern: plain "how it works" explainer ---
+Primary text:
+How whole-property mesh Wi-Fi works: several access points share one network, so your phone hands off as you walk from the office to the deck. Wire them back with Cat6 and it stays fast and stable.
+
+We plan it, install it, and can keep it monitored. Free site assessment on St. Thomas and St. John.
+Headline: Strong Wi-Fi from the house to the deck
+Call to action: Learn More

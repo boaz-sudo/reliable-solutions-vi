@@ -1,0 +1,14 @@
+{
+ "actor": "apify~facebook-ads-scraper",
+ "run_id": "bnAcVCyZwjoPF0lKm",
+ "status": "SUCCEEDED",
+ "items": 99,
+ "max_items": 100,
+ "cap_usd": 0.7,
+ "estimate_usd": 0.58,
+ "charged_usd": 0.48139999999999994,
+ "charged_events": {
+  "apify-default-dataset-item": 83,
+  "ecommerce-enrichment": 0
+ }
+}
